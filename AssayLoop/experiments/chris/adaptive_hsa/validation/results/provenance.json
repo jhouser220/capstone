@@ -1,0 +1,32 @@
+{
+  "method": "Frozen Adaptive HSA v1",
+  "development_fingerprint": "aef47288107b",
+  "cohort": "paper_validation",
+  "warm_start": "Three matched random batches",
+  "candidate_universe": 21147,
+  "eligible_screens": [
+    "1561",
+    "1581",
+    "1584",
+    "1644",
+    "1725",
+    "U_1793_dec",
+    "U_1793_merged",
+    "U_1794_dec",
+    "U_1795_dec",
+    "U_1795_merged",
+    "U_1796_dec",
+    "U_1797_dec",
+    "U_1797_merged",
+    "1815",
+    "1817",
+    "1818",
+    "1990",
+    "2048",
+    "2104",
+    "TR_1975_1976"
+  ],
+  "excluded": [],
+  "device": "cpu",
+  "hyperparameter_changes": false
+}

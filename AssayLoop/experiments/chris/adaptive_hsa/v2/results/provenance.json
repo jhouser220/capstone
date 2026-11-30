@@ -1,0 +1,29 @@
+{
+  "method": "Conservative Adaptive HSA v2",
+  "v1_fingerprint": "aef47288107b",
+  "initial_hsa_weight": 0.75,
+  "prior_strength": 1.0,
+  "feedback_strength": 2.0,
+  "feedback": "Regularized cumulative batch AUC advantage",
+  "device": "cpu",
+  "screens": [
+    "1830",
+    "1900",
+    "1905",
+    "1953",
+    "1985",
+    "2054",
+    "2404",
+    "2462",
+    "2466",
+    "U_1733_merged",
+    "U_1735_dec",
+    "U_1736_dec",
+    "U_2422_merged",
+    "U_2423_merged",
+    "U_2427_dec"
+  ],
+  "status": "Exploratory development evaluation",
+  "baseline_source": "/content/adaptive_hsa/results/aef47288107b/adaptive_hsa_results.csv",
+  "version": "0c1abcc4de25"
+}

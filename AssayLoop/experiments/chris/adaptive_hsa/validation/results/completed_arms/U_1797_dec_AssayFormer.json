@@ -1,0 +1,22 @@
+{
+  "row": {
+    "screen": "U_1797_dec",
+    "arm": "AssayFormer",
+    "protocol": "handoff",
+    "n_genes": 19010,
+    "total_hits": 1287,
+    "hit_density": 0.06770120988953182,
+    "picks": 1000,
+    "n_measured": 964,
+    "n_unknown": 36,
+    "hits": 533,
+    "recall": 0.41414141414141414,
+    "ef": 8.757848484848484,
+    "round_cumulative_hits": "[5, 13, 21, 91, 177, 259, 330, 409, 474, 533]",
+    "picks_sha": "4832842cb7c01de7",
+    "publication": "34373451",
+    "cohort": "paper_validation",
+    "warm_start": "matched_random_300"
+  },
+  "audit": []
+}
