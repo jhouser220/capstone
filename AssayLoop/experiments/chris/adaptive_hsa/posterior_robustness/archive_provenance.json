@@ -1,0 +1,31 @@
+{
+  "experiment": "Adaptive HSA posterior robustness",
+  "v1_fingerprint": "aef47288107b",
+  "validation_fingerprint": "7a220308ee80",
+  "draw0_fingerprint": "e1f067ff3455",
+  "draw1_fingerprint": "a803474faa1a",
+  "draw0_commit": "2ebdf389fc51c653786f36cf27f34f01f4dd717b",
+  "repository_revisions": {
+    "Jeff": "3b83fb26e43fa2e42f6d45b383b97ebb82758bf1",
+    "Odysseus": "2259d8c846d57a533a0f92ed25cf41917eec71e9",
+    "chris-gptoss-handoff": "d16b351aa2d7d7b854b54f90e3dc3977e217339f"
+  },
+  "posterior_seeds": {
+    "0": 2026101701,
+    "1": 2026101702
+  },
+  "warm_start_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "screens": 20,
+  "publications": 10,
+  "total_campaigns": 600,
+  "new_campaigns": 300,
+  "runner_sha256": "4bf71deae1fb5254f66ea76bbf3b582f1c28e20a42751906dc050cd3e199e9a1",
+  "combined_results_sha256": "0c20bb591ea2dbe445eccd4274258bb20746ce48bac4d276c01088f6b2cbf186",
+  "adaptive_parameters_changed": false
+}

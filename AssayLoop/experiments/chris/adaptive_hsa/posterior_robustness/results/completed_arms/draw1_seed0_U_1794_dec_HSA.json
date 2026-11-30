@@ -1,0 +1,25 @@
+{
+  "row": {
+    "screen": "U_1794_dec",
+    "arm": "HSA",
+    "protocol": "handoff",
+    "n_genes": 19010,
+    "total_hits": 1449,
+    "hit_density": 0.07622304050499737,
+    "picks": 1000,
+    "n_measured": 964,
+    "n_unknown": 36,
+    "hits": 594,
+    "recall": 0.40993788819875776,
+    "ef": 8.66895652173913,
+    "round_cumulative_hits": "[7, 11, 19, 104, 194, 287, 364, 443, 520, 594]",
+    "picks_sha": "f4396f7df756f5ac",
+    "final_hsa_weight": 1.0,
+    "seed": 0,
+    "posterior_draw": 1,
+    "publication": "34373451",
+    "cohort": "paper_validation",
+    "warm_start": "matched_random_300"
+  },
+  "audit": []
+}
