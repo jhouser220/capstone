@@ -1,0 +1,15 @@
+{
+  "experiment": "Adaptive HSA v1",
+  "fingerprint": "aef47288107b",
+  "repository_revisions": {
+    "Jeff": "3b83fb26e43fa2e42f6d45b383b97ebb82758bf1",
+    "Odysseus": "2259d8c846d57a533a0f92ed25cf41917eec71e9",
+    "chris-gptoss-handoff": "d16b351aa2d7d7b854b54f90e3dc3977e217339f"
+  },
+  "runner_sha256": "8a6be7a31b93524f50d8511170a11eaf4e590e4e3946d58e717f9f3401a2012f",
+  "original_runner_sha256": "84ddc55c12cef900637f23839f1f431ccfb737dc7a6b4a98d0eb52a7a40adf34",
+  "warm_start_sha256": "67ecbdb8e644799e48c8e763413ebafee68d9a5e71208c094f5c0b9f1fe8629c",
+  "screens": 15,
+  "campaigns": 60,
+  "status": "Exploratory development evaluation"
+}

@@ -1,0 +1,23 @@
+{
+  "row": {
+    "screen": "U_2427_dec",
+    "arm": "AssayFormer",
+    "protocol": "handoff",
+    "n_genes": 18800,
+    "total_hits": 283,
+    "hit_density": 0.015053191489361703,
+    "picks": 986,
+    "n_measured": 896,
+    "n_unknown": 90,
+    "hits": 29,
+    "recall": 0.10247349823321555,
+    "ef": 2.1670070671378094,
+    "round_cumulative_hits": "[13, 14, 20, 21, 21, 21, 22, 26, 28, 29]",
+    "picks_sha": "be284a951968133c",
+    "final_hsa_weight": 0.0,
+    "reference_hits_match": true,
+    "reference_picks_match": true,
+    "reference_hash_match": false
+  },
+  "audit": []
+}

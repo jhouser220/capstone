@@ -1,0 +1,33 @@
+{
+  "method": "Adaptive rank-weighted HSA",
+  "initial_hsa_weight": 0.75,
+  "minimum_weight": 0.1,
+  "maximum_weight": 0.9,
+  "learning_rate": 2.0,
+  "support_shrinkage": 10.0,
+  "feedback": "Previous measured batch AUC",
+  "warm_start_rounds": 3,
+  "numerical_rounds": 7,
+  "batch_size": 100,
+  "seed": 0,
+  "screen_ids": [
+    "1830",
+    "1900",
+    "1905",
+    "1953",
+    "1985",
+    "2054",
+    "2404",
+    "2462",
+    "2466",
+    "U_1733_merged",
+    "U_1735_dec",
+    "U_1736_dec",
+    "U_2422_merged",
+    "U_2423_merged",
+    "U_2427_dec"
+  ],
+  "candidate_universe_size": 21147,
+  "warm_start_sha256": "67ecbdb8e644799e48c8e763413ebafee68d9a5e71208c094f5c0b9f1fe8629c",
+  "status": "exploratory development evaluation"
+}

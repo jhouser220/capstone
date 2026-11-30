@@ -1,0 +1,23 @@
+{
+  "row": {
+    "screen": "1830",
+    "arm": "HSA",
+    "protocol": "handoff",
+    "n_genes": 18984,
+    "total_hits": 88,
+    "hit_density": 0.004635482511588706,
+    "picks": 990,
+    "n_measured": 971,
+    "n_unknown": 19,
+    "hits": 29,
+    "recall": 0.32954545454545453,
+    "ef": 6.968897727272727,
+    "round_cumulative_hits": "[12, 13, 14, 17, 22, 24, 25, 26, 29, 29]",
+    "picks_sha": "fb9d702dfe63cfcd",
+    "final_hsa_weight": 1.0,
+    "reference_hits_match": true,
+    "reference_picks_match": true,
+    "reference_hash_match": false
+  },
+  "audit": []
+}
