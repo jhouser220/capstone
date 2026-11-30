@@ -1,0 +1,25 @@
+{
+  "row": {
+    "screen": "WILSON_MERCS_inc",
+    "arm": "HSA",
+    "protocol": "handoff",
+    "n_genes": 18464,
+    "total_hits": 394,
+    "hit_density": 0.021338821490467938,
+    "picks": 1000,
+    "n_measured": 913,
+    "n_unknown": 87,
+    "hits": 100,
+    "recall": 0.25380710659898476,
+    "ef": 5.367258883248732,
+    "round_cumulative_hits": "[1, 1, 4, 18, 30, 43, 54, 68, 86, 100]",
+    "picks_sha": "2243150376323ec7",
+    "final_hsa_weight": 1.0,
+    "seed": 2,
+    "posterior_draw": 0,
+    "publication": "38467609",
+    "cohort": "external_public_reconstruction",
+    "warm_start": "matched_random_300"
+  },
+  "audit": []
+}

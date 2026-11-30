@@ -1,0 +1,25 @@
+{
+  "row": {
+    "screen": "ORGANOID_WTSI-OESO_005_minLib",
+    "arm": "HSA",
+    "protocol": "handoff",
+    "n_genes": 16562,
+    "total_hits": 1683,
+    "hit_density": 0.10161816205772249,
+    "picks": 1000,
+    "n_measured": 873,
+    "n_unknown": 127,
+    "hits": 646,
+    "recall": 0.3838383838383838,
+    "ef": 8.117030303030305,
+    "round_cumulative_hits": "[8, 17, 22, 100, 198, 296, 391, 480, 564, 646]",
+    "picks_sha": "886dc40b783609c0",
+    "final_hsa_weight": 1.0,
+    "seed": 1,
+    "posterior_draw": 1,
+    "publication": "42557320",
+    "cohort": "external_public_reconstruction",
+    "warm_start": "matched_random_300"
+  },
+  "audit": []
+}

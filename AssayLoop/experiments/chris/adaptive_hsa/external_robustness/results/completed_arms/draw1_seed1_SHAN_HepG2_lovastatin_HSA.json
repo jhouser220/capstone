@@ -1,0 +1,25 @@
+{
+  "row": {
+    "screen": "SHAN_HepG2_lovastatin",
+    "arm": "HSA",
+    "protocol": "handoff",
+    "n_genes": 19063,
+    "total_hits": 368,
+    "hit_density": 0.019304411687562292,
+    "picks": 1000,
+    "n_measured": 949,
+    "n_unknown": 51,
+    "hits": 90,
+    "recall": 0.24456521739130435,
+    "ef": 5.171820652173913,
+    "round_cumulative_hits": "[2, 5, 8, 16, 31, 44, 57, 67, 83, 90]",
+    "picks_sha": "85605b2978a1d122",
+    "final_hsa_weight": 1.0,
+    "seed": 1,
+    "posterior_draw": 1,
+    "publication": "40098013",
+    "cohort": "external_public_reconstruction",
+    "warm_start": "matched_random_300"
+  },
+  "audit": []
+}

@@ -1,0 +1,25 @@
+{
+  "row": {
+    "screen": "ORGANOID_WTSI-COLIVM_031_minLib",
+    "arm": "HSA",
+    "protocol": "handoff",
+    "n_genes": 16562,
+    "total_hits": 984,
+    "hit_density": 0.0594131143581693,
+    "picks": 1000,
+    "n_measured": 863,
+    "n_unknown": 137,
+    "hits": 437,
+    "recall": 0.44410569105691056,
+    "ef": 9.391503048780487,
+    "round_cumulative_hits": "[6, 10, 18, 90, 170, 230, 289, 342, 392, 437]",
+    "picks_sha": "6c37a3d55c114c17",
+    "final_hsa_weight": 1.0,
+    "seed": 1,
+    "posterior_draw": 1,
+    "publication": "42557320",
+    "cohort": "external_public_reconstruction",
+    "warm_start": "matched_random_300"
+  },
+  "audit": []
+}

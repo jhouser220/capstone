@@ -1,0 +1,25 @@
+{
+  "row": {
+    "screen": "SHAN_HeLa_lovastatin",
+    "arm": "HSA",
+    "protocol": "handoff",
+    "n_genes": 19063,
+    "total_hits": 359,
+    "hit_density": 0.018832292923464302,
+    "picks": 1000,
+    "n_measured": 950,
+    "n_unknown": 50,
+    "hits": 109,
+    "recall": 0.30362116991643456,
+    "ef": 6.4206768802228416,
+    "round_cumulative_hits": "[3, 4, 5, 10, 24, 35, 57, 78, 92, 109]",
+    "picks_sha": "563614f46799ed1a",
+    "final_hsa_weight": 1.0,
+    "seed": 2,
+    "posterior_draw": 0,
+    "publication": "40098013",
+    "cohort": "external_public_reconstruction",
+    "warm_start": "matched_random_300"
+  },
+  "audit": []
+}

@@ -1,0 +1,25 @@
+{
+  "row": {
+    "screen": "ORGANOID_WTSI-OVAR_018_minLib",
+    "arm": "HSA",
+    "protocol": "handoff",
+    "n_genes": 16562,
+    "total_hits": 1473,
+    "hit_density": 0.08893853399347905,
+    "picks": 1000,
+    "n_measured": 888,
+    "n_unknown": 112,
+    "hits": 594,
+    "recall": 0.40325865580448067,
+    "ef": 8.527710794297354,
+    "round_cumulative_hits": "[6, 15, 29, 113, 204, 287, 373, 449, 519, 594]",
+    "picks_sha": "4917cf9efcfa2e98",
+    "final_hsa_weight": 1.0,
+    "seed": 4,
+    "posterior_draw": 1,
+    "publication": "42557320",
+    "cohort": "external_public_reconstruction",
+    "warm_start": "matched_random_300"
+  },
+  "audit": []
+}

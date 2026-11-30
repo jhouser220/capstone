@@ -1,0 +1,123 @@
+{
+  "version": "02944358578c",
+  "method": "Frozen Adaptive HSA v1",
+  "development_fingerprint": "aef47288107b",
+  "cohort": "external_public_reconstruction",
+  "screens": [
+    "ABT_PARCB_dependency",
+    "NGUYEN_AraC_resistant",
+    "ORGANOID_WTSI-COLIVM_031_minLib",
+    "ORGANOID_WTSI-OESO_005_minLib",
+    "ORGANOID_WTSI-OVAR_018_minLib",
+    "SHAN_HeLa_LDLRko",
+    "SHAN_HeLa_lovastatin",
+    "SHAN_HepG2_lovastatin",
+    "TAU_CRISPRi_dec",
+    "WILSON_MERCS_inc"
+  ],
+  "publications": {
+    "ABT_PARCB_dependency": "41860961",
+    "WILSON_MERCS_inc": "38467609",
+    "NGUYEN_AraC_resistant": "39715471",
+    "SHAN_HepG2_lovastatin": "40098013",
+    "SHAN_HeLa_lovastatin": "40098013",
+    "SHAN_HeLa_LDLRko": "40098013",
+    "ORGANOID_WTSI-COLIVM_031_minLib": "42557320",
+    "ORGANOID_WTSI-OESO_005_minLib": "42557320",
+    "ORGANOID_WTSI-OVAR_018_minLib": "42557320",
+    "TAU_CRISPRi_dec": "41610849"
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "posterior_draws": [
+    0,
+    1
+  ],
+  "posterior_seeds": {
+    "0": 2026101701,
+    "1": 2026101702
+  },
+  "arms": [
+    "HSA",
+    "FixedBlend",
+    "AdaptiveHSA"
+  ],
+  "candidate_universe": 21147,
+  "budget_per_campaign": 1000,
+  "hyperparameter_changes": false,
+  "historical_bank_refitted": false,
+  "device": "cpu",
+  "new_campaigns": 300,
+  "previous_campaigns": 600,
+  "asset_hashes": {
+    "checkpoint": "c5a58d77c43916cd1261410cc0085fc45877dd7888db09aed9022002738d39f4",
+    "historical_template": "0e6f1ef5516ad23d587a1484ccd296c4a22932d64ebf7f98c50fa080344d063c",
+    "historical_reference": "3c135a66989423d19b77d7d9c130c7ab83d5e65be9fce9c5bd73835ba53a423e",
+    "external_screens": "d3f82c76322e9161ed8137c687fcc99afb6cc52cebb6ea3e750c487ba41ff469",
+    "external_preflight": "92799a26fc27c46d450c23a686e9b8de8dd1a6e6f8e80d4bade65dc54b2fa672",
+    "external_embeddings": "9a0bb14db5a486851a9b29d64e189dfe5fbc3816d65063a695aac34c47a999cc",
+    "previous_results": "0c20bb591ea2dbe445eccd4274258bb20746ce48bac4d276c01088f6b2cbf186",
+    "candidate_universe": "47078ee7bec4802bf0a35b45f2e52a5f3cf8cde0cc58a698ae006fb2aafc441c",
+    "external_banks": {
+      "ABT_PARCB_dependency": "03706d69a51b821b7c85f56778fca4b4a50468e513a5d2854c348612ce880b01",
+      "NGUYEN_AraC_resistant": "397d3bfad03151ff9215086de14c0478b8bbd09fb204174b94411566992dce34",
+      "ORGANOID_WTSI-COLIVM_031_minLib": "26f9e70c4a026056b6272cc2cc685761382298bed08a59212100cc532cc75c2b",
+      "ORGANOID_WTSI-OESO_005_minLib": "26f9e70c4a026056b6272cc2cc685761382298bed08a59212100cc532cc75c2b",
+      "ORGANOID_WTSI-OVAR_018_minLib": "26f9e70c4a026056b6272cc2cc685761382298bed08a59212100cc532cc75c2b",
+      "SHAN_HeLa_LDLRko": "7b8b24f46dca5721e1db8257e6bcfabcecc97158ae252f90ffc08f760304b1ab",
+      "SHAN_HeLa_lovastatin": "7b8b24f46dca5721e1db8257e6bcfabcecc97158ae252f90ffc08f760304b1ab",
+      "SHAN_HepG2_lovastatin": "7b8b24f46dca5721e1db8257e6bcfabcecc97158ae252f90ffc08f760304b1ab",
+      "TAU_CRISPRi_dec": "a3e24cd6befe4f5ccb73d4b40c4de5b74fef4bb43d6830c9093e670dafbd1a3a",
+      "WILSON_MERCS_inc": "04d7d9711dd621c312337da7ed895aa4768a4a404649292d743697554b7d5cc9"
+    }
+  },
+  "embedding_hashes": {
+    "ABT_PARCB_dependency": "41056464216d030aef099c84e8b8d0fb1b5f82e91a959503fa1ed89d6aa0f2ae",
+    "NGUYEN_AraC_resistant": "6de281125e4866fdf69135e20f28fe96755d68b76169c2d634cc3c75a50a8b48",
+    "ORGANOID_WTSI-COLIVM_031_minLib": "56d22ec01fee630df063c7c3e7c887e0c8e85f8ff3bef20f8eb832075991c8b0",
+    "ORGANOID_WTSI-OESO_005_minLib": "4be29b9175f8669e4a318104354784046354e1c69153ef1fe26575ad88ffa072",
+    "ORGANOID_WTSI-OVAR_018_minLib": "369049c59fb2f8bcb8672f6c699794faaa39dc4c38e710777ec027cfc2970fdf",
+    "SHAN_HeLa_LDLRko": "4327566b1ee939d07b13429a8ea46c5d55898d2e2177774202c297bcc3c73f0c",
+    "SHAN_HeLa_lovastatin": "0e9545dac45d86f1930290bacae62a5f521cd34eb3812cf68b55b7326ba7af76",
+    "SHAN_HepG2_lovastatin": "3fe9948d95b31e19e26174b87c5c8beff363ac0f140971fee1959d7c38620907",
+    "TAU_CRISPRi_dec": "9e0972704174b4c65785d4f6eb99f4fee45f582248d626420af3f16d103c332a",
+    "WILSON_MERCS_inc": "a90dbd6474f5a8f60a321ee863300fa74202b7dd186f13057aece215b70db8d8"
+  },
+  "analysis_plan": {
+    "primary_cohort": "external_only",
+    "primary_metric": "publication_weighted_recall",
+    "secondary_cohort": "combined_900",
+    "comparisons": [
+      [
+        "AdaptiveHSA",
+        "HSA"
+      ],
+      [
+        "AdaptiveHSA",
+        "FixedBlend"
+      ],
+      [
+        "FixedBlend",
+        "HSA"
+      ]
+    ],
+    "multiple_comparison_correction": "Holm",
+    "paired_test": "exact_publication_sign_flip",
+    "bootstrap_repetitions": 50000
+  },
+  "limitations": [
+    "Public-data reconstructions, not exact frozen team targets.",
+    "Wilson has six additional source genes.",
+    "Nguyen has three additional source genes.",
+    "Samelson has seven additional genes and one additional hit.",
+    "Schukken excluded because target definitions differ.",
+    "Newly generated compatible description embeddings.",
+    "Random warm starts rather than genuine LLM proposals.",
+    "Combined analysis is secondary and includes prior results."
+  ]
+}

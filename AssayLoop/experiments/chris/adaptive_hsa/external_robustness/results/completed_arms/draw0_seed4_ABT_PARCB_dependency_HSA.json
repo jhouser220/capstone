@@ -1,0 +1,25 @@
+{
+  "row": {
+    "screen": "ABT_PARCB_dependency",
+    "arm": "HSA",
+    "protocol": "handoff",
+    "n_genes": 14459,
+    "total_hits": 1398,
+    "hit_density": 0.09668718445259009,
+    "picks": 1000,
+    "n_measured": 752,
+    "n_unknown": 248,
+    "hits": 295,
+    "recall": 0.21101573676680974,
+    "ef": 4.462349785407725,
+    "round_cumulative_hits": "[9, 17, 21, 63, 109, 149, 191, 229, 263, 295]",
+    "picks_sha": "4732692d8a78b9f3",
+    "final_hsa_weight": 1.0,
+    "seed": 4,
+    "posterior_draw": 0,
+    "publication": "41860961",
+    "cohort": "external_public_reconstruction",
+    "warm_start": "matched_random_300"
+  },
+  "audit": []
+}

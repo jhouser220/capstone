@@ -1,0 +1,11 @@
+screen,publication,genes,hits,gene_delta,hit_delta,counts_verified,donor_overlap,benchmark_overlap,embedding_cached,ready
+ABT_PARCB_dependency,41860961,14459,1398,0,0,True,False,False,True,True
+WILSON_MERCS_inc,38467609,18464,394,6,0,True,False,False,True,True
+NGUYEN_AraC_resistant,39715471,19114,240,3,0,True,False,False,True,True
+SHAN_HepG2_lovastatin,40098013,19063,368,0,0,True,False,False,True,True
+SHAN_HeLa_lovastatin,40098013,19063,359,0,0,True,False,False,True,True
+SHAN_HeLa_LDLRko,40098013,19062,227,0,0,True,False,False,True,True
+ORGANOID_WTSI-COLIVM_031_minLib,42557320,16562,984,0,0,True,False,False,True,True
+ORGANOID_WTSI-OESO_005_minLib,42557320,16562,1683,0,0,True,False,False,True,True
+ORGANOID_WTSI-OVAR_018_minLib,42557320,16562,1473,0,0,True,False,False,True,True
+TAU_CRISPRi_dec,41610849,18825,729,7,1,True,False,False,True,True

@@ -1,0 +1,25 @@
+{
+  "row": {
+    "screen": "TAU_CRISPRi_dec",
+    "arm": "HSA",
+    "protocol": "handoff",
+    "n_genes": 18825,
+    "total_hits": 729,
+    "hit_density": 0.03872509960159363,
+    "picks": 1000,
+    "n_measured": 946,
+    "n_unknown": 54,
+    "hits": 124,
+    "recall": 0.1700960219478738,
+    "ef": 3.5970205761316874,
+    "round_cumulative_hits": "[8, 14, 18, 35, 49, 58, 79, 92, 103, 124]",
+    "picks_sha": "f71a663ec3951e71",
+    "final_hsa_weight": 1.0,
+    "seed": 2,
+    "posterior_draw": 1,
+    "publication": "41610849",
+    "cohort": "external_public_reconstruction",
+    "warm_start": "matched_random_300"
+  },
+  "audit": []
+}

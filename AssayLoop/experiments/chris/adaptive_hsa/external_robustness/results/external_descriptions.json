@@ -1,0 +1,72 @@
+{
+  "ABT_PARCB_dependency": {
+    "publication": "41860961",
+    "team_id": "E225_ABT_PARCB_DEPENDENCY",
+    "description": "Phenotype: Genes whose knockout reduces proliferation and is depleted from the population over fourteen days (MAGeCK)\nCleaned phenotype: Fitness / Proliferation / Viability\nCell line: PARCB1 / PARCB3 / PARCB9\nCell type: small cell neuroendocrine prostate carcinoma\nOrganism: Homo sapiens\nLibrary methodology: Knockout\nCondition: Genome-wide CRISPR-Cas9 knockout dependency screen in PARCB small cell neuroendocrine prostate carcinoma models (PARCB1, PARCB3, PARCB9), GeCKO v2 library, sgRNA abundance after fourteen days of culture versus the starting material\nContrast: 2 weeks vs starting material\nDescription: Genome-wide CRISPR-Cas9 knockout dependency screen in PARCB small cell neuroendocrine prostate carcinoma models (PARCB1, PARCB3, PARCB9), GeCKO v2 library, sgRNA abundance after fourteen days of culture versus the starting material",
+    "cache_key": "d3ed419c1498c174e1f4c27019d80c0e43dafbb4",
+    "embedding_cached": true
+  },
+  "WILSON_MERCS_inc": {
+    "publication": "38467609",
+    "team_id": "E226_WILSON_MERCS_HIGH",
+    "description": "Phenotype: Genes whose knockout increases mitochondria-endoplasmic reticulum contact sites, enriched in the high-reporter-fluorescence sorted population\nCleaned phenotype: Molecular Output / Reporter / Pathway Activity\nCell line: HeLa\nCell type: cervical adenocarcinoma, split-mVenus MERCS reporter\nOrganism: Homo sapiens\nLibrary methodology: Knockout\nCondition: Genome-wide CRISPR-Cas9 knockout screen in HeLa-Cas9 cells carrying a doxycycline-inducible split-mVenus mitochondria-endoplasmic reticulum contact site reporter, sorted by median reporter fluorescence intensity and compared high versus low population\nContrast: high versus low reporter fluorescence\nDescription: Genome-wide CRISPR-Cas9 knockout screen in HeLa-Cas9 cells carrying a doxycycline-inducible split-mVenus mitochondria-endoplasmic reticulum contact site reporter, sorted by median reporter fluorescence intensity and compared high versus low population",
+    "cache_key": "b7d053f3aca2d3f40b6f36d327d2e4c162716723",
+    "embedding_cached": true
+  },
+  "NGUYEN_AraC_resistant": {
+    "publication": "39715471",
+    "team_id": "E232_NGUYEN_K562_ARAC_KO_SENSITIZATION",
+    "description": "Phenotype: Genes whose knockout confers resistance to cytarabine (AraC) (negative selection, sgRNA depletion)\nCleaned phenotype: Drug / Chemical / Environmental Response\nCell line: K-562\nCell type: chronic myeloid leukaemia, AML model\nOrganism: Homo sapiens\nLibrary methodology: Knockout\nCondition: Genome-wide CRISPR-Cas9 knockout screen in K-562 myeloid leukaemia cells treated with cytarabine for four days and compared with an untreated control, Brunello library, MAGeCK-MLE differential beta score\nContrast: cytarabine versus untreated control, day 4\nDescription: Genome-wide CRISPR-Cas9 knockout screen in K-562 myeloid leukaemia cells treated with cytarabine for four days and compared with an untreated control, Brunello library, MAGeCK-MLE differential beta score",
+    "cache_key": "d2083d8e6253dd073efcbc603bc7594360be38d7",
+    "embedding_cached": true
+  },
+  "SHAN_HepG2_lovastatin": {
+    "publication": "40098013",
+    "team_id": "E236_SHAN_HEPG2_LOVASTATIN",
+    "description": "Phenotype: Genes whose knockout is synthetically lethal with lovastatin, depleting the cells that carry it\nCleaned phenotype: Drug / Chemical / Environmental Response\nCell line: Hep G2\nCell type: hepatocellular carcinoma\nOrganism: Homo sapiens\nLibrary methodology: Knockout\nCondition: Genome-scale CRISPR-Cas9 knockout screen in Hep G2 hepatocellular carcinoma cells treated with lovastatin, an HMG-CoA reductase inhibitor, and compared with vehicle\nContrast: lovastatin versus vehicle\nDescription: Genome-scale CRISPR-Cas9 knockout screen in Hep G2 hepatocellular carcinoma cells treated with lovastatin, an HMG-CoA reductase inhibitor, and compared with vehicle",
+    "cache_key": "f820acb077d443f74d68c0b6455a38c361ad60d7",
+    "embedding_cached": true
+  },
+  "SHAN_HeLa_lovastatin": {
+    "publication": "40098013",
+    "team_id": "E236_SHAN_HELA_LOVASTATIN",
+    "description": "Phenotype: Genes whose knockout is synthetically lethal with lovastatin, depleting the cells that carry it\nCleaned phenotype: Drug / Chemical / Environmental Response\nCell line: HeLa\nCell type: cervical adenocarcinoma\nOrganism: Homo sapiens\nLibrary methodology: Knockout\nCondition: Genome-scale CRISPR-Cas9 knockout screen in HeLa cells treated with lovastatin, an HMG-CoA reductase inhibitor, and compared with vehicle\nContrast: lovastatin versus vehicle\nDescription: Genome-scale CRISPR-Cas9 knockout screen in HeLa cells treated with lovastatin, an HMG-CoA reductase inhibitor, and compared with vehicle",
+    "cache_key": "8c7089468bde3dacb8d9ebd3f575990ae75bb4db",
+    "embedding_cached": true
+  },
+  "SHAN_HeLa_LDLRko": {
+    "publication": "40098013",
+    "team_id": "E236_SHAN_HELA_LDLR_KO",
+    "description": "Phenotype: Genes whose knockout is synthetically lethal with loss of the LDL receptor, depleting the cells that carry it\nCleaned phenotype: Drug / Chemical / Environmental Response\nCell line: HeLa\nCell type: cervical adenocarcinoma, LDLR-ablated clones\nOrganism: Homo sapiens\nLibrary methodology: Knockout\nCondition: Genome-scale CRISPR-Cas9 knockout screen in LDLR-ablated HeLa single-cell clones compared with an AAVS1-knockout control, probing synthetic lethality with loss of the LDL receptor\nContrast: LDLR-knockout clones versus AAVS1-knockout control\nDescription: Genome-scale CRISPR-Cas9 knockout screen in LDLR-ablated HeLa single-cell clones compared with an AAVS1-knockout control, probing synthetic lethality with loss of the LDL receptor",
+    "cache_key": "8df934991ea28cd6dfc1c4b365013de03cc3469e",
+    "embedding_cached": true
+  },
+  "ORGANOID_WTSI-COLIVM_031_minLib": {
+    "publication": "42557320",
+    "team_id": "E239_ORGANOID_COLO_031",
+    "description": "Phenotype: Genes whose knockout reduces organoid fitness and is depleted over the course of the screen (BAGEL2 fitness genes)\nCleaned phenotype: Fitness / Proliferation / Viability\nCell line: WTSI-COLIVM_031\nCell type: colorectal carcinoma, patient-derived organoid\nOrganism: Homo sapiens\nLibrary methodology: Knockout\nCondition: Genome-wide CRISPR-Cas9 knockout dependency screen in WTSI-COLIVM_031, a patient-derived colorectal cancer organoid, using the MinLibCas9 minimal genome-wide CRISPR knockout library; sgRNA depletion between the early time point and the end of screening, CRISPRcleanR-corrected and called with BAGEL2\nContrast: end of screen versus early time point\nDescription: Genome-wide CRISPR-Cas9 knockout dependency screen in WTSI-COLIVM_031, a patient-derived colorectal cancer organoid, using the MinLibCas9 minimal genome-wide CRISPR knockout library; sgRNA depletion between the early time point and the end of screening, CRISPRcleanR-corrected and called with BAGEL2",
+    "cache_key": "49419004d45b66744d1696fb9f5ed6b259c4a87f",
+    "embedding_cached": true
+  },
+  "ORGANOID_WTSI-OESO_005_minLib": {
+    "publication": "42557320",
+    "team_id": "E239_ORGANOID_OESO_005",
+    "description": "Phenotype: Genes whose knockout reduces organoid fitness and is depleted over the course of the screen (BAGEL2 fitness genes)\nCleaned phenotype: Fitness / Proliferation / Viability\nCell line: WTSI-OESO_005\nCell type: oesophageal carcinoma, patient-derived organoid\nOrganism: Homo sapiens\nLibrary methodology: Knockout\nCondition: Genome-wide CRISPR-Cas9 knockout dependency screen in WTSI-OESO_005, a patient-derived oesophageal cancer organoid, using the MinLibCas9 minimal genome-wide CRISPR knockout library; sgRNA depletion between the early time point and the end of screening, CRISPRcleanR-corrected and called with BAGEL2\nContrast: end of screen versus early time point\nDescription: Genome-wide CRISPR-Cas9 knockout dependency screen in WTSI-OESO_005, a patient-derived oesophageal cancer organoid, using the MinLibCas9 minimal genome-wide CRISPR knockout library; sgRNA depletion between the early time point and the end of screening, CRISPRcleanR-corrected and called with BAGEL2",
+    "cache_key": "42b45f6a20da72e6afce21c4e3e41ae542396f87",
+    "embedding_cached": true
+  },
+  "ORGANOID_WTSI-OVAR_018_minLib": {
+    "publication": "42557320",
+    "team_id": "E239_ORGANOID_OVAR_018",
+    "description": "Phenotype: Genes whose knockout reduces organoid fitness and is depleted over the course of the screen (BAGEL2 fitness genes)\nCleaned phenotype: Fitness / Proliferation / Viability\nCell line: WTSI-OVAR_018\nCell type: colorectal carcinoma, patient-derived organoid\nOrganism: Homo sapiens\nLibrary methodology: Knockout\nCondition: Genome-wide CRISPR-Cas9 knockout dependency screen in WTSI-OVAR_018, a patient-derived colorectal cancer organoid, using the MinLibCas9 minimal genome-wide CRISPR knockout library; sgRNA depletion between the early time point and the end of screening, CRISPRcleanR-corrected and called with BAGEL2\nContrast: end of screen versus early time point\nDescription: Genome-wide CRISPR-Cas9 knockout dependency screen in WTSI-OVAR_018, a patient-derived colorectal cancer organoid, using the MinLibCas9 minimal genome-wide CRISPR knockout library; sgRNA depletion between the early time point and the end of screening, CRISPRcleanR-corrected and called with BAGEL2",
+    "cache_key": "8d88e4fa644f5f41ca86674a10e3b048f192c0be",
+    "embedding_cached": true
+  },
+  "TAU_CRISPRi_dec": {
+    "publication": "41610849",
+    "team_id": "E245_SAMELSON_T22_LOWERING",
+    "description": "Phenotype: Genes whose knockdown decreases the neuronal tau level, enriched in the low-tau sorted population\nCleaned phenotype: Molecular Output / Reporter / Pathway Activity\nCell line: iPSC-derived neuron\nCell type: human iPSC-derived glutamatergic neuron, CRISPRi\nOrganism: Homo sapiens\nLibrary methodology: Inhibition\nCondition: Genome-wide CRISPR interference (CRISPRi) knockdown screen in iPSC-derived human neurons carrying a doxycycline-inducible CRISPRi machinery, stained for tau and sorted by antibody fluorescence, comparing the high- and low-signal sorted populations\nContrast: high versus low tau antibody signal\nDescription: Genome-wide CRISPR interference (CRISPRi) knockdown screen in iPSC-derived human neurons carrying a doxycycline-inducible CRISPRi machinery, stained for tau and sorted by antibody fluorescence, comparing the high- and low-signal sorted populations",
+    "cache_key": "7bf4f8879c284a4503b46282c06917df8be1aa5f",
+    "embedding_cached": true
+  }
+}

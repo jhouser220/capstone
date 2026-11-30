@@ -1,0 +1,112 @@
+[
+  {
+    "team_id": "E225_ABT_PARCB_DEPENDENCY",
+    "screen": "ABT_PARCB_dependency",
+    "status": "OK",
+    "genes": 14459,
+    "expected_genes": 14459,
+    "gene_delta": 0,
+    "hits": 1398,
+    "expected_hits": 1398,
+    "hit_match": true
+  },
+  {
+    "team_id": "E226_WILSON_MERCS_HIGH",
+    "screen": "WILSON_MERCS_inc",
+    "status": "OK",
+    "genes": 18464,
+    "expected_genes": 18458,
+    "gene_delta": 6,
+    "hits": 394,
+    "expected_hits": 394,
+    "hit_match": true
+  },
+  {
+    "team_id": "E232_NGUYEN_K562_ARAC_KO_SENSITIZATION",
+    "screen": "NGUYEN_AraC_resistant",
+    "status": "OK",
+    "genes": 19114,
+    "expected_genes": 19111,
+    "gene_delta": 3,
+    "hits": 240,
+    "expected_hits": 240,
+    "hit_match": true
+  },
+  {
+    "team_id": "E236_SHAN_HEPG2_LOVASTATIN",
+    "screen": "SHAN_HepG2_lovastatin",
+    "status": "OK",
+    "genes": 19063,
+    "expected_genes": 19063,
+    "gene_delta": 0,
+    "hits": 368,
+    "expected_hits": 368,
+    "hit_match": true
+  },
+  {
+    "team_id": "E236_SHAN_HELA_LOVASTATIN",
+    "screen": "SHAN_HeLa_lovastatin",
+    "status": "OK",
+    "genes": 19063,
+    "expected_genes": 19063,
+    "gene_delta": 0,
+    "hits": 359,
+    "expected_hits": 359,
+    "hit_match": true
+  },
+  {
+    "team_id": "E236_SHAN_HELA_LDLR_KO",
+    "screen": "SHAN_HeLa_LDLRko",
+    "status": "OK",
+    "genes": 19062,
+    "expected_genes": 19062,
+    "gene_delta": 0,
+    "hits": 227,
+    "expected_hits": 227,
+    "hit_match": true
+  },
+  {
+    "team_id": "E239_ORGANOID_COLO_031",
+    "screen": "ORGANOID_WTSI-COLIVM_031_minLib",
+    "status": "OK",
+    "genes": 16562,
+    "expected_genes": 16562,
+    "gene_delta": 0,
+    "hits": 984,
+    "expected_hits": 984,
+    "hit_match": true
+  },
+  {
+    "team_id": "E239_ORGANOID_OESO_005",
+    "screen": "ORGANOID_WTSI-OESO_005_minLib",
+    "status": "OK",
+    "genes": 16562,
+    "expected_genes": 16562,
+    "gene_delta": 0,
+    "hits": 1683,
+    "expected_hits": 1683,
+    "hit_match": true
+  },
+  {
+    "team_id": "E239_ORGANOID_OVAR_018",
+    "screen": "ORGANOID_WTSI-OVAR_018_minLib",
+    "status": "OK",
+    "genes": 16562,
+    "expected_genes": 16562,
+    "gene_delta": 0,
+    "hits": 1473,
+    "expected_hits": 1473,
+    "hit_match": true
+  },
+  {
+    "team_id": "E245_SAMELSON_T22_LOWERING",
+    "screen": "TAU_CRISPRi_dec",
+    "status": "CHECK",
+    "genes": 18825,
+    "expected_genes": 18818,
+    "gene_delta": 7,
+    "hits": 729,
+    "expected_hits": 728,
+    "hit_match": false
+  }
+]

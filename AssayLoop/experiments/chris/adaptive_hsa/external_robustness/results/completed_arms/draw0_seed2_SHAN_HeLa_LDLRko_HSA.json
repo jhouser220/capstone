@@ -1,0 +1,25 @@
+{
+  "row": {
+    "screen": "SHAN_HeLa_LDLRko",
+    "arm": "HSA",
+    "protocol": "handoff",
+    "n_genes": 19062,
+    "total_hits": 227,
+    "hit_density": 0.011908509075647887,
+    "picks": 1000,
+    "n_measured": 967,
+    "n_unknown": 33,
+    "hits": 16,
+    "recall": 0.07048458149779736,
+    "ef": 1.4905374449339208,
+    "round_cumulative_hits": "[2, 4, 4, 6, 7, 10, 11, 13, 13, 16]",
+    "picks_sha": "1bd852f98321c2eb",
+    "final_hsa_weight": 1.0,
+    "seed": 2,
+    "posterior_draw": 0,
+    "publication": "40098013",
+    "cohort": "external_public_reconstruction",
+    "warm_start": "matched_random_300"
+  },
+  "audit": []
+}
