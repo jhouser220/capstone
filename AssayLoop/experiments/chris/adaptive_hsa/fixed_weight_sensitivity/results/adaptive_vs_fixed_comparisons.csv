@@ -1,0 +1,5 @@
+comparator,adaptive_additional_hits,adaptive_recall_delta_pp,adaptive_wins,ties,adaptive_losses
+Fixed_25,10,-0.5610513163527252,5,2,8
+Fixed_50,8,0.09938586167485515,7,3,5
+Fixed_75,11,0.36583091266432055,7,3,5
+Fixed_90,15,0.3674194969832176,9,1,5

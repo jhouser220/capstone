@@ -1,0 +1,49 @@
+{
+  "version": "16123e31b480",
+  "development_fingerprint": "aef47288107b",
+  "status": "exploratory fixed-weight sensitivity analysis",
+  "cohort": "original 15 GPT-OSS development screens",
+  "fixed_weights": [
+    0.25,
+    0.5,
+    0.75,
+    0.9
+  ],
+  "adaptive_parameters_changed": false,
+  "adaptive_results_reused": true,
+  "fixed75_exact_reproduction_count": 15,
+  "device": "cpu",
+  "new_fixed_weight_campaigns": 45,
+  "fixed75_control_replays": 15,
+  "adaptive_replays": 0,
+  "api_calls_required": 0,
+  "asset_hashes": {
+    "checkpoint": "c5a58d77c43916cd1261410cc0085fc45877dd7888db09aed9022002738d39f4",
+    "baseline": "42c78b6e670259dd6c965bd7f63182d0c36fd2e764f2ed17ba8c0d98f72ab5fe",
+    "warm_starts": "67ecbdb8e644799e48c8e763413ebafee68d9a5e71208c094f5c0b9f1fe8629c",
+    "banks": {
+      "1830": "a42ca8c0d07d3d93f410b456168442c8710da472c2f55e10a0143724db863c66",
+      "1900": "6a866a52218d85cde304c37067da8183ced7a3718c0325c58be571752de7334f",
+      "1905": "6a866a52218d85cde304c37067da8183ced7a3718c0325c58be571752de7334f",
+      "1953": "05f44c85d7eefa3ecbf3513400f647d14731e216f721b9ff915ebf5ece19b433",
+      "1985": "1c21526338dec07903184c64fea97259c7d30b9766cfa4c8d1266b3b08550846",
+      "2054": "fea4478aa54d72f447b55dcc32be4cfde7b18d47506749838479fd21a90e9f4c",
+      "2404": "4df2ee00deb8de1bc6d30e6dc4e02010bbea4a32972a44ad47edfd537977828c",
+      "2462": "574d3f52f470d01769b3afd5e7e31411792ffc1687ee7937c76657bece30bd1b",
+      "2466": "c881f29b22002f19735d7068b52a6d844267c069b4a1ec4e4ca01394ae8c3b97",
+      "U_1733_merged": "b966c0d315885ef100e303f18093052f454dd01c2133f8d801bab6eab585cdea",
+      "U_1735_dec": "aede296cdff1a2f6b71779d74b0690ade1c53675a37837b807a306376b04542b",
+      "U_1736_dec": "aede296cdff1a2f6b71779d74b0690ade1c53675a37837b807a306376b04542b",
+      "U_2422_merged": "369249fb34a16ab2a1101a6f9ebe1c83794079ebd93f27373ed993b1899eb7d8",
+      "U_2423_merged": "369249fb34a16ab2a1101a6f9ebe1c83794079ebd93f27373ed993b1899eb7d8",
+      "U_2427_dec": "369249fb34a16ab2a1101a6f9ebe1c83794079ebd93f27373ed993b1899eb7d8"
+    },
+    "candidate_universe": "47078ee7bec4802bf0a35b45f2e52a5f3cf8cde0cc58a698ae006fb2aafc441c"
+  },
+  "limitations": [
+    "Previously examined development screens.",
+    "Fixed weights assessed on the same development cohort.",
+    "Descriptive sensitivity analysis, not independent confirmation.",
+    "A best-performing fixed weight would require separate validation."
+  ]
+}
