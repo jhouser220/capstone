@@ -1,0 +1,27 @@
+{
+  "original_run": "ed24a924b97c",
+  "rerun_version": "35090c5435a7",
+  "campaigns": 584,
+  "screens": 146,
+  "matching_hit_counts": 580,
+  "matching_printed_recalls": 580,
+  "matching_printed_final_weights": 574,
+  "matching_adjusted_p_values": 1,
+  "original_hit_totals": {
+    "HSA": 7669,
+    "Fixed_25": 7338,
+    "Fixed_75": 7591,
+    "AdaptiveHSA": 7675
+  },
+  "rerun_hit_totals": {
+    "AdaptiveHSA": 7677,
+    "Fixed_25": 7338,
+    "Fixed_75": 7591,
+    "HSA": 7670
+  },
+  "adaptive_algorithm_changed": false,
+  "expanded_runner_reconstructed_from_chat": true,
+  "original_gene_selections_available_for_comparison": false,
+  "original_embeddings_recovered": false,
+  "comparison_precision": "Original notebook output: recall to 4 decimals, weights to 3 decimals."
+}

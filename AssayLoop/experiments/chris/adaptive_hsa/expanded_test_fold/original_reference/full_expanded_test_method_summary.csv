@@ -1,0 +1,5 @@
+arm,screens,publications,hits,available_hits,average_recall,recall_defined_screens,picks,total_recall_pct,average_recall_pct,publication_recall_pct,additional_hits_vs_HSA,average_recall_delta_vs_HSA_pp
+AdaptiveHSA,146,34,7675,45058,0.2736,146,146000,17.0336,27.3624,24.3870,6,0.8052
+Fixed_25,146,34,7338,45058,0.2695,146,146000,16.2857,26.9507,23.4543,-331,0.3934
+Fixed_75,146,34,7591,45058,0.2719,146,146000,16.8472,27.1855,23.9017,-78,0.6282
+HSA,146,34,7669,45058,0.2656,146,146000,17.0203,26.5572,23.7219,0,0.0000
